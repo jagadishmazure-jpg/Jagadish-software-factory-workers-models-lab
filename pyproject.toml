@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jagadish-software-factory-workers-models-lab"
+version = "0.1.0"
+description = "Offline lab: one factory vs many, worker/model routing with cost-latency-quality trade-offs, sandbox tiers."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["factoryworkers*"]
